@@ -12,6 +12,10 @@
 		20E789572F94158D005ACA39 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E789562F94158D005ACA39 /* Item.swift */; };
 		20E789592F94158E005ACA39 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20E789582F94158E005ACA39 /* Assets.xcassets */; };
 		20E7895C2F94158E005ACA39 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20E7895B2F94158E005ACA39 /* Preview Assets.xcassets */; };
+		20E789732F941692005ACA39 /* NotebookDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E789722F941692005ACA39 /* NotebookDetailView.swift */; };
+		20E789782F9416DE005ACA39 /* TodoItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E789742F9416DE005ACA39 /* TodoItemRow.swift */; };
+		20E7897A2F9416DE005ACA39 /* TodoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E789762F9416DE005ACA39 /* TodoDetailView.swift */; };
+		20E7897B2F9416DE005ACA39 /* TodoListSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E789772F9416DE005ACA39 /* TodoListSidebar.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -22,6 +26,10 @@
 		20E789582F94158E005ACA39 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		20E7895B2F94158E005ACA39 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		20E7895D2F94158E005ACA39 /* DoList_Manager.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DoList_Manager.entitlements; sourceTree = "<group>"; };
+		20E789722F941692005ACA39 /* NotebookDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotebookDetailView.swift; sourceTree = "<group>"; };
+		20E789742F9416DE005ACA39 /* TodoItemRow.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TodoItemRow.swift; sourceTree = "<group>"; };
+		20E789762F9416DE005ACA39 /* TodoDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TodoDetailView.swift; sourceTree = "<group>"; };
+		20E789772F9416DE005ACA39 /* TodoListSidebar.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TodoListSidebar.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,6 +62,10 @@
 		20E789512F94158D005ACA39 /* DoList Manager */ = {
 			isa = PBXGroup;
 			children = (
+				20E789762F9416DE005ACA39 /* TodoDetailView.swift */,
+				20E789742F9416DE005ACA39 /* TodoItemRow.swift */,
+				20E789772F9416DE005ACA39 /* TodoListSidebar.swift */,
+				20E789722F941692005ACA39 /* NotebookDetailView.swift */,
 				20E789522F94158D005ACA39 /* DoList_ManagerApp.swift */,
 				20E789542F94158D005ACA39 /* ContentView.swift */,
 				20E789562F94158D005ACA39 /* Item.swift */,
@@ -143,7 +155,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				20E789552F94158D005ACA39 /* ContentView.swift in Sources */,
+				20E789782F9416DE005ACA39 /* TodoItemRow.swift in Sources */,
 				20E789572F94158D005ACA39 /* Item.swift in Sources */,
+				20E7897B2F9416DE005ACA39 /* TodoListSidebar.swift in Sources */,
+				20E7897A2F9416DE005ACA39 /* TodoDetailView.swift in Sources */,
+				20E789732F941692005ACA39 /* NotebookDetailView.swift in Sources */,
 				20E789532F94158D005ACA39 /* DoList_ManagerApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
